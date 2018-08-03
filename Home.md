@@ -11,19 +11,19 @@
 * 4.Spark对数据进行读取和处理，并将处理后的分析结果存入Hbase中。
 * 5.Web前端进行过车统计，错误数据，过车次数，两车相遇次数的查询展示，并进行轨迹重现的百度地图演示。
 ### 软件功能
-* 1.地点过车统计
+### 1.地点过车统计
 * 输入placeid和eid进行查询：
 ![过车统计](https://github.com/15130140362/savePictureAndOther/blob/master/recordanalyse/%E8%BF%87%E8%BD%A6%E7%BB%9F%E8%AE%A1.jpg)
 * 查询结果为这辆车在这个地点的经过信息。
-* 2.轨迹重现
+### 2.轨迹重现
 ![轨迹重现](https://github.com/15130140362/savePictureAndOther/blob/master/recordanalyse/%E8%BD%A8%E8%BF%B9%E9%87%8D%E7%8E%B0.jpg)
 * 从数据库中查询出来的车辆的轨迹信息导入js脚本显示在百度地图上，进行轨迹动态回放。
-* 3.地点过车次数：
+### 3.地点过车次数：
 ![过车次数](https://github.com/15130140362/savePictureAndOther/blob/master/recordanalyse/%E8%BF%87%E8%BD%A6%E6%AC%A1%E6%95%B0.jpg)
 * 查询的结果为这个地点的总共的过车次数。
-* 4.两车相遇次数
+###  4.两车相遇次数
 ![两车相遇次数](https://github.com/15130140362/savePictureAndOther/blob/master/recordanalyse/%E4%B8%A4%E8%BD%A6%E7%9B%B8%E9%81%87%E6%AC%A1%E6%95%B0.jpg)
 * 查询的结果为两辆车的相遇次数。
-* 5.错误数据展示
+### 5.错误数据展示
 ![错误数据](https://github.com/15130140362/savePictureAndOther/blob/master/recordanalyse/%E9%94%99%E8%AF%AF%E6%95%B0%E6%8D%AE.jpg)
 * 将kafka过滤出来的错误数据查询出来展示在前端：
